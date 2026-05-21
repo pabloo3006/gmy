@@ -1,0 +1,247 @@
+/* Configuraciones generales y paleta de colores */
+:root {
+    --bg-black: #0a0a0a;
+    --bg-dark-grey: #171717;
+    --purple-main: #5e0099;
+    --purple-light: #9d00ff;
+    --purple-dark: #2a004d;
+    --text-white: #e0e0e0;
+    --text-muted: #a0a0a0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-black);
+    color: var(--text-white);
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(to bottom, var(--purple-dark), var(--bg-black));
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 2px solid var(--purple-main);
+}
+
+header h1 {
+    font-size: 3.5rem;
+    color: var(--purple-light);
+    text-shadow: 0 0 15px var(--purple-main);
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav a {
+    color: var(--text-white);
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--purple-light);
+}
+
+.logo-pequeno {
+    width: 80px; /* Ajusta este valor al tamaño que prefieras */
+    height: auto;
+    object-fit: contain; /* Asegura que la imagen no se deforme */
+}
+
+/* Secciones Generales */
+section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.section-dark {
+    background-color: var(--bg-black);
+}
+
+.section-purple {
+    background-color: var(--bg-dark-grey);
+    border-top: 1px solid var(--purple-dark);
+    border-bottom: 1px solid var(--purple-dark);
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: var(--purple-light);
+    margin-bottom: 1.5rem;
+}
+
+/* Botón de descarga */
+.btn-descarga {
+    display: inline-block;
+    background-color: var(--purple-main);
+    color: white;
+    padding: 1rem 2rem;
+    margin-top: 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: 1px solid var(--purple-light);
+    box-shadow: 0 0 10px var(--purple-dark);
+    transition: all 0.3s ease;
+}
+
+.btn-descarga:hover {
+    background-color: var(--purple-light);
+    box-shadow: 0 0 20px var(--purple-main);
+    transform: scale(1.05);
+}
+
+/* Tarjetas de "Cómo Jugar" */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: var(--bg-black);
+    border: 1px solid var(--purple-main);
+    padding: 2rem;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+}
+
+.card h3 {
+    color: var(--purple-light);
+    margin-bottom: 1rem;
+}
+
+/* Lista de Reglas */
+.rules-list {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    list-style: none;
+}
+
+.rules-list li {
+    background-color: var(--bg-dark-grey);
+    margin-bottom: 1rem;
+    padding: 1.5rem;
+    border-left: 5px solid var(--purple-main);
+    border-radius: 0 5px 5px 0;
+}
+
+/* Footer (Contacto y Redes) */
+footer {
+    background-color: var(--bg-dark-grey);
+    border-top: 2px solid var(--purple-main);
+    padding: 3rem 2rem 1rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.social-media, .contact-form-container {
+    flex: 1;
+    min-width: 300px;
+}
+
+.social-media h3, .contact-form-container h3 {
+    color: var(--purple-light);
+    margin-bottom: 1.5rem;
+}
+
+.social-media ul {
+    list-style: none;
+}
+
+.social-media li {
+    margin-bottom: 0.8rem;
+}
+
+.social-media a {
+    color: var(--text-white);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-media a:hover {
+    color: var(--purple-light);
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+input, textarea {
+    background-color: var(--bg-black);
+    border: 1px solid var(--purple-dark);
+    color: var(--text-white);
+    padding: 0.8rem;
+    border-radius: 4px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--purple-light);
+    box-shadow: 0 0 5px var(--purple-dark);
+}
+
+.btn-submit {
+    background-color: transparent;
+    color: var(--purple-light);
+    border: 2px solid var(--purple-main);
+    padding: 0.8rem;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: var(--purple-main);
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--purple-dark);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
